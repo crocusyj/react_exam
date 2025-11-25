@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/react_exam.git/static/css/main.177ff644.css",
+    "main.js": "/react_exam.git/static/js/main.2f36e21e.js",
+    "static/js/453.21391c59.chunk.js": "/react_exam.git/static/js/453.21391c59.chunk.js",
+    "index.html": "/react_exam.git/index.html",
+    "main.177ff644.css.map": "/react_exam.git/static/css/main.177ff644.css.map",
+    "main.2f36e21e.js.map": "/react_exam.git/static/js/main.2f36e21e.js.map",
+    "453.21391c59.chunk.js.map": "/react_exam.git/static/js/453.21391c59.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.177ff644.css",
+    "static/js/main.2f36e21e.js"
+  ]
+}
